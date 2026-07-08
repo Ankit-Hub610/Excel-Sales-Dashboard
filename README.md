@@ -70,3 +70,7 @@ Monitor customer returns and order trends.
 Evaluate category-wise profitability.
 Identify top-performing products based on sales and profit.
 Explore business trends using interactive Year and Month filters.
+
+<img width="1807" height="881" alt="Screenshot 2026-07-07 210619" src="https://github.com/user-attachments/assets/2b6158a9-3385-452d-8908-4e17fc61cb06" />
+<img width="1733" height="867" alt="Screenshot 2026-07-07 210759" src="https://github.com/user-attachments/assets/6f9f3f02-ba55-4c0c-bec2-84d3a7b915de" />
+
